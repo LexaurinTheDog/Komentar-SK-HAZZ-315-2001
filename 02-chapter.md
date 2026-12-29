@@ -427,6 +427,15 @@ Ustanovenie upravuje mechanizmus ukončenia výkonu funkcie nadriadeného, prič
 
 Časové hľadisko upravuje odsek 3, ktorý stanovuje, že vykonávanie funkcie sa pri odvolaní podľa odseku 1 neskončí okamžite dňom vydania rozhodnutia, ale dňom určeným v samotnom rozhodnutí, pričom obdobie medzi vydaním rozhodnutia a skutočným skončením výkonu funkcie nesmie presiahnuť jeden mesiac - ide o istý druh „výpovednej", respektíve prechodnej lehoty umožňujúcej riadne odovzdanie funkcie. Odsek 4 napokon upravuje osobitné, ex lege pôsobiace dôvody zániku výkonu funkcie nadriadeného, ktoré nastávajú automaticky dňom nadobudnutia právoplatnosti nepriaznivého záveru služobného hodnotenia (nespôsobilosť vykonávať doterajšiu alebo akúkoľvek funkciu podľa § 40 ods. 7 písm. b) a c)) alebo dňom nadobudnutia právoplatnosti rozhodnutia o uložení niektorého zo závažnejších disciplinárnych opatrení podľa § 77 písm. b) až d). Tieto skutočnosti pôsobia bez potreby osobitného rozhodnutia o odvolaní, keďže ich právny následok vyplýva priamo zo zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/21/2013](https://obcan.justice.sk/content/public/item/74e2ea8f-861c-4d3a-bed4-7a95e0553b28) — 20. 3. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-21-2013.md)
+  > „V zákonoch upravujúcich výkon štátnej služby v Slovenskej republike je štandardné, že odvolanie resp. inú zmenu v nadriadených pozíciách možno vykonať aj bez uvedenia dôvodu.“
+  >
+  > „Ako príklad sa dá uviesť … § 50 ods. 2 zákona č. 315/2001 Z. z. o Hasičskom a záchrannom zbore. Takýto spôsob odvolávania nadriadených štátnych zamestnancov je prejavom modelu štátnej služby uplatňovaného v Slovenskej republike, ktorý nezabezpečuje garancie definitívy.“
+- *NSS SR* [6Ssk/150/2025](https://obcan.justice.sk/content/public/item/c00d8e6b-1d91-41d3-b943-b66c669baf4b) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-150-2025.md)
+  > „Možno sa stotožniť so správnym súdom, že samotné posúdenie vylúčenia odkladného účinku z dôvodu naliehavosti všeobecného záujmu je ponechané na správnej úvahe správneho orgánu, avšak na rozdiel od dôvodu odvolania nadriadeného z funkcie podľa § 50 ods. 2 zákona č. 315/2001 Z.z. v tomto prípade je … nevyhnutné, aby bola naliehavosť všeobecného záujmu nielen deklarovaná, ale aby bola aj naplnená konkrétnym obsahom.“
+
 ### § 51
 
 **Doslovné znenie:**

@@ -18,6 +18,11 @@
 
 *Poznámka:* Ide o nález ÚS SR sp. zn. PL. ÚS 6/2022 o možnosti odvolať vedúceho štátneho zamestnanca z funkcie bez uvedenia dôvodu (vec odvolania nadriadeného podľa § 50 ods. 2).
 
+**K § 2:**
+
+> „Výhrady k spôsobu výkonu funkcie sú totiž práve tými výhradami, kvôli ktorým je v § 50 ods. 2 cit. zák. ustanovené oprávnenie ministra odvolať nadriadeného bez uvedenia dôvodu ustanovené. Správny súd pritom na základe cit. § 27 ods. 2 SSP nie je oprávnený posudzovať, či výhrady ministra sú oprávnené alebo nie, resp. či nadriadený vykonáva svoju funkciu dobre alebo nie; posúdiť to je totiž práve súčasťou oprávnení ministra ako hlavy zboru (porov. § 2 ods. 4 zákona č. 315/2001 Z. z.), ktorý je oprávnený z toho vyvodiť dôsledky na trvanie funkcie nadriadeného.“
+
 ## Citované v komentári
 
 - § 12 — [01-chapter.md](../01-chapter.md)
+- § 2 — [01-chapter.md](../01-chapter.md)

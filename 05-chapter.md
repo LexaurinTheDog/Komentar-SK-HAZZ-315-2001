@@ -283,6 +283,11 @@ Ustanovenie podrobne upravuje priebeh odvolacieho konania v jeho dvoch fázach -
 
 Rozklad predstavuje osobitný riadny opravný prostriedok uplatniteľný výlučne proti prvostupňovým rozhodnutiam ministra, teda situácii, keď minister sám vystupuje ako služobný orgán vydávajúci rozhodnutie (napríklad vo vzťahu k riaditeľovi Horskej záchrannej služby podľa § 13 ods. 1 písm. a), alebo vo veciach zverených jeho priamej pôsobnosti), s výnimkou prípadov, keď minister rozhoduje ako odvolací orgán o odvolaní proti rozhodnutiu jemu podriadeného orgánu - v takom prípade sa totiž už uplatní systém odvolania podľa § 154 a § 154a. Dôvod pre osobitnú úpravu rozkladu spočíva v tom, že proti prvostupňovému rozhodnutiu ministra by inak nebolo možné podať klasické odvolanie, keďže by chýbal nadriadený orgán v zmysle § 154a ods. 3 (minister je vrcholným predstaviteľom rezortu). Rozklad preto rieši práve túto medzeru tým, že o ňom nerozhoduje formálne nadriadený orgán, ale samotný minister, avšak na základe návrhu ním ustanovenej osobitnej komisie, ktorá plní funkciu poradného a kontrolného mechanizmu obdobnú poradnej odvolacej komisii podľa § 154a ods. 4. Proti rozhodnutiu o rozklade sa už nemožno ďalej odvolať, čím sa uzatvára tento opravný mechanizmus na jednom stupni. Posledná veta zabezpečuje primerané použitie ustanovení o odvolaní aj na rozklad a konanie o ňom, čo znamená, že sa naň analogicky vzťahujú napríklad lehoty na podanie, dôsledky spočívajúce v odkladnom účinku, možnosť autoremedúry a ďalšie procesné inštitúty upravené v § 154 a § 154a.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/150/2025](https://obcan.justice.sk/content/public/item/c00d8e6b-1d91-41d3-b943-b66c669baf4b) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-150-2025.md)
+  > „Druhý výrok (ii/) žalobca nebol oprávnený napadnúť opravným prostriedkom, keďže v súlade s § 154 ods. 8 v spojení s § 155 zákona č. 315/2001 Z.z. proti rozhodnutiu o vylúčení odkladného účinku sa nemožno odvolať (podať rozklad). Ide teda o jednostupňové konanie.“
+
 ### § 156
 
 **Doslovné znenie:**
@@ -343,6 +348,12 @@ Preskúmanie rozhodnutia mimo odvolacieho konania je druhým mimoriadnym opravn�
 > Správna žaloba na preskúmanie právoplatného rozhodnutia vo veciach služobného pomeru sa musí podať do jedného mesiaca odo dňa doručenia rozhodnutia odvolacieho orgánu.
 
 Ustanovenie uzatvára oddiel venovaný preskúmaniu rozhodnutia úpravou posledného, súdneho štádia ochrany práv účastníka konania po vyčerpaní riadnych opravných prostriedkov v rámci samotného zboru. Po nadobudnutí právoplatnosti rozhodnutia (spravidla rozhodnutia odvolacieho orgánu, prípadne rozhodnutia o rozklade) má dotknutý účastník možnosť domáhať sa jeho súdneho prieskumu prostredníctvom správnej žaloby podanej na príslušný správny súd podľa Správneho súdneho poriadku. Zákon stanovuje pomerne krátku, jednomesačnú lehotu na podanie správnej žaloby plynúcu odo dňa doručenia rozhodnutia odvolacieho orgánu, čo je kratšie než všeobecná dvojmesačná lehota podľa Správneho súdneho poriadku pre podanie správnej žaloby proti rozhodnutiu orgánu verejnej správy - táto osobitná, skrátená lehota odráža špecifickú povahu služobného pomeru príslušníkov ozbrojených zborov a potrebu rýchleho vyjasnenia právneho postavenia príslušníka aj v záujme zachovania akcieschopnosti a fungovania zboru. Súdny prieskum predstavuje poslednú záruku zákonnosti rozhodovania vo veciach služobného pomeru a dopĺňa vnútrozborový systém opravných prostriedkov (odvolanie, rozklad) o nezávislý súdny dohľad realizovaný mimo štruktúr samotného ozbrojeného zboru.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžk/28/2018](https://obcan.justice.sk/content/public/item/e7a3ca9d-2c17-4abd-8401-b3ff2394cdbd) — 5. 3. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžk-28-2018.md)
+  > „Na základe uvedených skutočností treba konštatovať, že žaloba bola podaná po uplynutí jednomesačnej lehoty na jej podanie (§ 158 ods. 2 zákona č. 315/2001 Z. z. v znení účinnom do 30.06.2015), t. j. žaloba bola podaná oneskorene. Preto postupoval krajský súd zákonným spôsobom keď podľa ustanovenia § 98 ods. 1 písm. d/ SSP žalobu odmietol.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia účinného do 30. 6. 2015 (vtedy § 158 ods. 2, „návrh“); jednomesačná lehota sa v súčasnom znení zachovala.
 
 ### § 159
 

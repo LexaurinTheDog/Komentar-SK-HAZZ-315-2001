@@ -352,6 +352,13 @@ Ustanovenie vymedzuje základný princíp rozsahu a spôsobu náhrady škody sp�
 
 Odsek 3 však z tohto limitu vyníma dve kategórie prípadov, pri ktorých sa strop trojnásobku neuplatní - škodu vzniknutú schodkom alebo stratou zverených hodnôt podľa osobitnej zodpovednosti § 134ad ods. 1 (kde je zodpovednosť sprísnená už samotným mechanizmom obráteného dôkazného bremena) a škodu spôsobenú pod vplyvom alkoholu alebo iných návykových látok, kde sa zvýšená prísnosť odôvodňuje vlastným zavineným vystavením sa rizikovému stavu. Odsek 4 napokon rieši úmyselne spôsobenú škodu a škodu podľa odseku 3 písm. b) zhodne - v oboch prípadoch možno okrem skutočnej škody požadovať aj náhradu inej škody (napríklad ušlého zisku alebo následnej škody presahujúcej priamy majetkový úbytok), čo predstavuje najprísnejší stupeň zodpovednosti vyhradený pre najzávažnejšie formy zavinenia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžo/43/2016](https://obcan.justice.sk/content/public/item/b67dd45c-d699-47de-bed7-dc4496a25d15) — 23. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžo-43-2016.md)
+  > „Z ustanovení § 134ae ods. 1 a § 134ag zákona č. 315/2001 Z. z. vyplýva, že ak príslušník poškodenú vec na základe dohody neuvedie do pôvodného stavu, je povinný nahradiť skutočnú škodu, a to v peniazoch, pričom pri určení škody na veci sa vychádza z ceny tejto veci v čase jej poškodenia alebo straty.“
+  >
+  > „S odkazom na úpravu inštitútov občianskeho práva sa pod pojmom škoda všeobecne rozumie skutočná škoda a ušlý zisk. Vzhľadom na povahu vzťahu medzi páchateľom a poškodeným logicky neprichádza uplatnenie nároku na ušlý zisk do úvahy. Skutočnou škodou sa všeobecne rozumie majetková ujma, ktorá spočíva v zmenšení majetku poškodeného a je objektívne vyjadriteľná peniazmi.“
+
 ### § 134af
 
 **Doslovné znenie:**
