@@ -312,6 +312,14 @@ Obnova konania je mimoriadnym opravným prostriedkom, ktorý umožňuje prelomi�
 
 Ustanovenie určuje príslušnosť na rozhodovanie o povolení obnovy konania a upravuje jeho účinky. Odsek 1 zveruje právomoc povoliť obnovu konania služobnému orgánu, ktorý vo veci rozhodol v poslednom stupni - teda buď prvostupňovému orgánu, ak jeho rozhodnutie nadobudlo právoplatnosť bez odvolania, alebo odvolaciemu orgánu, ak práve on vydal posledné, právoplatné rozhodnutie vo veci. Táto väzba na "posledný stupeň" zabezpečuje, že o obnove rozhoduje orgán, ktorý má najucelenejší prehľad o pôvodnom konaní a jeho výsledku, pričom aj tu platí, že konanie o povolení obnovy môže byť iniciované tak návrhom účastníka konania, ako aj z vlastného podnetu samotného služobného orgánu. Odsek 2 pripúšťa proti rozhodnutiu o obnove konania riadny opravný prostriedok - odvolanie alebo rozklad, podľa toho, ktorý z týchto prostriedkov je v danom prípade relevantný vzhľadom na postavenie rozhodujúceho orgánu - a súčasne priznáva rozhodnutiu o povolení obnovy konania odkladný účinok, avšak iba za predpokladu, že napadnuté (pôvodné) rozhodnutie sa ešte nevykonalo; ak už bolo vykonané, odkladný účinok stráca praktický zmysel, keďže niet čo odkladať.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/64/2013](https://obcan.justice.sk/content/public/item/359455c7-caae-480d-bac6-8240fd24a032) — 17. 12. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-64-2013.md)
+  > „Obnova konania ako mimoriadny opravný prostriedok je inštitút, úlohou ktorého je odstrániť nedostatky v zistení skutkového stavu veci alebo nedodržaní niektorých procesných podmienok. Jej účelom je okrem uvedeného odstránenia skutkových nedostatkov aj vydanie nového meritórneho rozhodnutia. Obnova konania dáva účastníkovi konania možnosť, aby sa, v prípade splnenia zákonom ustanovených podmienok, o jeho právoplatne skončenej veci opätovne rozhodlo. Inštitút obnovy konania tak umožňuje prekonať prekážku rei iudicate.“
+  >
+  > „Konanie o obnove pozostáva z dvoch fáz - prvým je konanie o povolenie obnovy (v danej veci § 156a ods. 1 zákona č. 315/2001 Z. z.) a v prípade jej povolenia nasleduje nové konanie vo veci, pričom nové rozhodnutie vo veci nahrádza rozhodnutie pôvodné … a toto pôvodné rozhodnutie prestáva existovať ako celok (teda včítane potvrdzujúceho rozhodnutia odvolacieho orgánu).“
+  *Poznámka:* Rozhodnutie odkazuje na § 156a ods. 2 v staršom znení; podľa aktuálneho znenia ods. 2 upravuje odvolanie (rozklad) a odkladný účinok rozhodnutia o povolení obnovy.
+
 ### § 156b
 
 **Doslovné znenie:**

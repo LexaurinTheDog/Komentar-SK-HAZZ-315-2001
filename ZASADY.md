@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [315/2001 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2001/315/)
 
-Vyťažených bolo 21 judikatúrnych téz z 12 miestnych rozhodnutí.
+Vyťažených bolo 22 judikatúrnych téz z 13 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -16,11 +16,6 @@ Vyťažených bolo 21 judikatúrnych téz z 12 miestnych rozhodnutí.
 
 - *NSS SR* [7Ssk/95/2025](judikatura/NSS-SR-7Ssk-95-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/e352630a-6798-4833-b622-2be169218e88)) — 28. 1. 2026, rozsudok, citovaná pasáž
   > „Výhrady k spôsobu výkonu funkcie sú totiž práve tými výhradami, kvôli ktorým je v § 50 ods. 2 cit. zák. ustanovené oprávnenie ministra odvolať nadriadeného bez uvedenia dôvodu ustanovené. Správny súd pritom na základe cit. § 27 ods. 2 SSP nie je oprávnený posudzovať, či výhrady ministra sú oprávnené alebo nie, resp. či nadriadený vykonáva svoju funkciu dobre alebo nie; posúdiť to je totiž práve súčasťou oprávnení ministra ako hlavy zboru (porov. § 2 ods. 4 zákona č. 315/2001 Z. z.), ktorý je oprávnený z toho vyvodiť dôsledky na trvanie funkcie nadriadeného.“
-
-### [§ 12](01-chapter.md)
-
-- *NSS SR* [7Ssk/95/2025](judikatura/NSS-SR-7Ssk-95-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/e352630a-6798-4833-b622-2be169218e88)) — 28. 1. 2026, rozsudok, citovaná pasáž
-  > „Podobne podľa § 12 ods. 1 zákona č. 315/2001 Z. z. je štátnou službou príslušníkov Hasičského a záchranného zboru plnenie úloh zboru príslušníkom v služobnom úrade alebo v zahraničí. Pojem štátnej služby príslušníka je teda obsahovo podobný štátnej službe štátneho zamestnanca v zmysle zákona č. 55/2017 Z. z., a preto sú aj právne závery ústavného súdu vyslovené v tomto náleze prenositeľné na štátnu službu podľa zákona č. 315/2001 Z. z.“
 
 ### [§ 41](02-chapter.md)
 
@@ -43,15 +38,6 @@ Vyťažených bolo 21 judikatúrnych téz z 12 miestnych rozhodnutí.
   >
   > „S odkazom na úpravu inštitútov občianskeho práva sa pod pojmom škoda všeobecne rozumie skutočná škoda a ušlý zisk. Vzhľadom na povahu vzťahu medzi páchateľom a poškodeným logicky neprichádza uplatnenie nároku na ušlý zisk do úvahy. Skutočnou škodou sa všeobecne rozumie majetková ujma, ktorá spočíva v zmenšení majetku poškodeného a je objektívne vyjadriteľná peniazmi.“
 
-### [§ 140](04-chapter.md)
-
-- *NS SR* [3Sžo/63/2014](judikatura/NS-SR-3Sžo-63-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/2430ada8-c859-4083-8a2b-d4eecdd365e4)) — 6. 10. 2015, rozsudok, citovaná pasáž
-  > „Na záver je nutné vysporiadať sa aj s otázkou litispendencie. V zmysle § 140 ods. 1 zákona č. 315/2001 Z.z. sa konanie vo veciach služobného pomeru začína na návrh účastníka konania alebo na podnet služobného orgánu. Konanie je začaté buď dňom, keď je návrh účastníka konania doručený služobnému orgánu príslušnému vo veci rozhodnúť alebo dňom, keď služobný orgán príslušný vo veci rozhodnúť vykonal voči účastníkovi konania prvý úkon. V zákone nie je upravená žiadna výnimka, na ktorú poukazuje žalovaný v odvolaní, že v týchto prípadoch boli oprávnení rozhodovať rôzni vedúci služobného úradu a na základe rozdielnych právnych dôvodov uvedených v § 50 zákona č. 315/2001 Z.z. V ustanovení § 140 ods. 1 zákona č. 315/2001 Z.z. je jednoznačne upravený začiatok konania vo veciach služobného pomeru. V tejto veci išlo o tých istých účastníkov konania, pričom žalobkyňa podala svoj návrh skôr, ako bol voči nej vykonaný prvý úkon zo strany služobného orgánu.“
-- *NS SR* [7Sžo/9/2016](judikatura/NS-SR-7Sžo-9-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/ac1ae941-39ba-4911-a28b-21973108e33b)) — 4. 7. 2017, rozsudok, citovaná pasáž
-  > „Na rozdiel od tu aplikovaného zákona č. 315/2001 Z.z. Sociálna poisťovňa nemá podľa zákona č. 461/2003 Z.z. povinnosť, aby o začatí konania upovedomila všetkých známych účastníkov konania.“
-  >
-  > „Z ustanovenia § 140 ods. 3 a § 141 ods. 4 zákona č. 315/2001 Z.z. však jednoznačne a bez výnimky vyplýva povinnosť služobného orgánu upovedomiť o začatí konania všetkých známych účastníkov konania ako aj povinnosť postupovať v úzkej súčinnosti s účastníkom konania, umožniť mu, aby mohol svoje práva a záujmy účinne obhajovať, najmä sa vyjadriť k podkladu rozhodnutia a uplatniť svoje návrhy.“
-
 ### [§ 150a](05-chapter.md)
 
 - *NS SR* [3Sžk/26/2017](judikatura/NS-SR-3Sžk-26-2017.md) ([plný text](https://www.nsud.sk/data/att/f61/537786.6e6123.pdf)) — 27. 9. 2018, rozsudok, citovaná pasáž
@@ -62,10 +48,12 @@ Vyťažených bolo 21 judikatúrnych téz z 12 miestnych rozhodnutí.
 - *NSS SR* [6Ssk/150/2025](judikatura/NSS-SR-6Ssk-150-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/c00d8e6b-1d91-41d3-b943-b66c669baf4b)) — 25. 3. 2026, rozsudok, citovaná pasáž
   > „Druhý výrok (ii/) žalobca nebol oprávnený napadnúť opravným prostriedkom, keďže v súlade s § 154 ods. 8 v spojení s § 155 zákona č. 315/2001 Z.z. proti rozhodnutiu o vylúčení odkladného účinku sa nemožno odvolať (podať rozklad). Ide teda o jednostupňové konanie.“
 
-### [§ 158](05-chapter.md)
+### [§ 156a](05-chapter.md)
 
-- *NS SR* [4Sžk/28/2018](judikatura/NS-SR-4Sžk-28-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/e7a3ca9d-2c17-4abd-8401-b3ff2394cdbd)) — 5. 3. 2019, uznesenie, citovaná pasáž
-  > „Na základe uvedených skutočností treba konštatovať, že žaloba bola podaná po uplynutí jednomesačnej lehoty na jej podanie (§ 158 ods. 2 zákona č. 315/2001 Z. z. v znení účinnom do 30.06.2015), t. j. žaloba bola podaná oneskorene. Preto postupoval krajský súd zákonným spôsobom keď podľa ustanovenia § 98 ods. 1 písm. d/ SSP žalobu odmietol.“
+- *NS SR* [5Sžo/64/2013](judikatura/NS-SR-5Sžo-64-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/359455c7-caae-480d-bac6-8240fd24a032)) — 17. 12. 2013, uznesenie, citovaná pasáž
+  > „Obnova konania ako mimoriadny opravný prostriedok je inštitút, úlohou ktorého je odstrániť nedostatky v zistení skutkového stavu veci alebo nedodržaní niektorých procesných podmienok. Jej účelom je okrem uvedeného odstránenia skutkových nedostatkov aj vydanie nového meritórneho rozhodnutia. Obnova konania dáva účastníkovi konania možnosť, aby sa, v prípade splnenia zákonom ustanovených podmienok, o jeho právoplatne skončenej veci opätovne rozhodlo. Inštitút obnovy konania tak umožňuje prekonať prekážku rei iudicate.“
+  >
+  > „Konanie o obnove pozostáva z dvoch fáz - prvým je konanie o povolenie obnovy (v danej veci § 156a ods. 1 zákona č. 315/2001 Z. z.) a v prípade jej povolenia nasleduje nové konanie vo veci, pričom nové rozhodnutie vo veci nahrádza rozhodnutie pôvodné … a toto pôvodné rozhodnutie prestáva existovať ako celok (teda včítane potvrdzujúceho rozhodnutia odvolacieho orgánu).“
 
 ### [§ 154a](05-chapter.md)
 
@@ -73,6 +61,15 @@ Vyťažených bolo 21 judikatúrnych téz z 12 miestnych rozhodnutí.
   > „Z ustanovenia § 154a ods. 4, 5 zákona č. 315/2001 Z.z. výslovne plynie pre žalovaného povinnosť prerokovať každé odvolanie podané účastníkom konania v poradnej odvolacej komisii (s výnimkou ústrednej lekárskej komory; § 154a ods. 5 menovaného zákona). Pokiaľ teda zákonom predpokladaný procesný postup nebol dodržaný, rozhodnutie, ktoré bolo výsledkom takéhoto postupu nemožno považovať za vydané v súlade so zákonom, a teda zákonné.“
   >
   > „Taktiež zo spisu nevyplýva, z ktorých ďalších členov bola poradná odvolacia komisia zložená (s výnimkou jej predsedu), čím bola žalobcovi odňatá možnosť namietať prípadnú zaujatosť jej členov.“
+
+### [§ 140](04-chapter.md)
+
+- *NS SR* [3Sžo/63/2014](judikatura/NS-SR-3Sžo-63-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/2430ada8-c859-4083-8a2b-d4eecdd365e4)) — 6. 10. 2015, rozsudok, citovaná pasáž
+  > „Na záver je nutné vysporiadať sa aj s otázkou litispendencie. V zmysle § 140 ods. 1 zákona č. 315/2001 Z.z. sa konanie vo veciach služobného pomeru začína na návrh účastníka konania alebo na podnet služobného orgánu. Konanie je začaté buď dňom, keď je návrh účastníka konania doručený služobnému orgánu príslušnému vo veci rozhodnúť alebo dňom, keď služobný orgán príslušný vo veci rozhodnúť vykonal voči účastníkovi konania prvý úkon. V zákone nie je upravená žiadna výnimka, na ktorú poukazuje žalovaný v odvolaní, že v týchto prípadoch boli oprávnení rozhodovať rôzni vedúci služobného úradu a na základe rozdielnych právnych dôvodov uvedených v § 50 zákona č. 315/2001 Z.z. V ustanovení § 140 ods. 1 zákona č. 315/2001 Z.z. je jednoznačne upravený začiatok konania vo veciach služobného pomeru. V tejto veci išlo o tých istých účastníkov konania, pričom žalobkyňa podala svoj návrh skôr, ako bol voči nej vykonaný prvý úkon zo strany služobného orgánu.“
+- *NS SR* [7Sžo/9/2016](judikatura/NS-SR-7Sžo-9-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/ac1ae941-39ba-4911-a28b-21973108e33b)) — 4. 7. 2017, rozsudok, citovaná pasáž
+  > „Na rozdiel od tu aplikovaného zákona č. 315/2001 Z.z. Sociálna poisťovňa nemá podľa zákona č. 461/2003 Z.z. povinnosť, aby o začatí konania upovedomila všetkých známych účastníkov konania.“
+  >
+  > „Z ustanovenia § 140 ods. 3 a § 141 ods. 4 zákona č. 315/2001 Z.z. však jednoznačne a bez výnimky vyplýva povinnosť služobného orgánu upovedomiť o začatí konania všetkých známych účastníkov konania ako aj povinnosť postupovať v úzkej súčinnosti s účastníkom konania, umožniť mu, aby mohol svoje práva a záujmy účinne obhajovať, najmä sa vyjadriť k podkladu rozhodnutia a uplatniť svoje návrhy.“
 
 ### [§ 52](02-chapter.md)
 
@@ -116,9 +113,19 @@ Vyťažených bolo 21 judikatúrnych téz z 12 miestnych rozhodnutí.
   >
   > „Sloboda a vážnosť sú základné náležitosti vôle. Sloboda vôle vychádza z podmienok utvárania vôle konajúceho subjektu.“
 
+### [§ 12](01-chapter.md)
+
+- *NSS SR* [7Ssk/95/2025](judikatura/NSS-SR-7Ssk-95-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/e352630a-6798-4833-b622-2be169218e88)) — 28. 1. 2026, rozsudok, citovaná pasáž
+  > „Podobne podľa § 12 ods. 1 zákona č. 315/2001 Z. z. je štátnou službou príslušníkov Hasičského a záchranného zboru plnenie úloh zboru príslušníkom v služobnom úrade alebo v zahraničí. Pojem štátnej služby príslušníka je teda obsahovo podobný štátnej službe štátneho zamestnanca v zmysle zákona č. 55/2017 Z. z., a preto sú aj právne závery ústavného súdu vyslovené v tomto náleze prenositeľné na štátnu službu podľa zákona č. 315/2001 Z. z.“
+
 ### [§ 13](01-chapter.md)
 
 - *NSS SR* [1Sžk/23/2020](judikatura/NSS-SR-1Sžk-23-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/0170b616-1e29-4c43-9b69-9dc3dfe553dc)) — 24. 2. 2022, rozsudok, citovaná pasáž
   > „Najvyšší správny súd dodáva, že nemôže nariadenie ministra vnútra Slovenskej republiky č. 168/2012 z 20. decembra 2012 považovať za všeobecne záväzný právny predpis vydaný v režime čl. 123 Ústavy SR, ktorý by následne podliehal prieskumu Ústavným súdom SR podľa čl. 125 ods. 1 písm. b/ Ústavy SR. Ustanovenie § 13 ods. 1 písm. b/ zákona č. 315/ 2001 Z.z. oprávňuje ministra vnútra na delegáciu jeho úloh ako vedúceho služobného úradu na inú osobu, a teda ho neoprávňuje na vydanie právneho predpisu.“
   >
   > „Najvyšší správny súd, preto s odkazom na uvedené, zastáva názor, že pokiaľ krajský súd s … poukazom na Čl. 7 nariadenia ministra vnútra Slovenskej republiky č. 168/2012 z 20. decembra 2012 v spojení s § 13 ods. 1 písm. b/ zákona č. 315/2001 Z.z. uzavrel, že riaditeľ Krajského riaditeľstva Hasičského a záchranného zboru v Bratislave mal právomoc konať a rozhodovať ako vedúci služobného úradu, vec správne právne posúdil.“
+
+### [§ 158](05-chapter.md)
+
+- *NS SR* [4Sžk/28/2018](judikatura/NS-SR-4Sžk-28-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/e7a3ca9d-2c17-4abd-8401-b3ff2394cdbd)) — 5. 3. 2019, uznesenie, citovaná pasáž
+  > „Na základe uvedených skutočností treba konštatovať, že žaloba bola podaná po uplynutí jednomesačnej lehoty na jej podanie (§ 158 ods. 2 zákona č. 315/2001 Z. z. v znení účinnom do 30.06.2015), t. j. žaloba bola podaná oneskorene. Preto postupoval krajský súd zákonným spôsobom keď podľa ustanovenia § 98 ods. 1 písm. d/ SSP žalobu odmietol.“
