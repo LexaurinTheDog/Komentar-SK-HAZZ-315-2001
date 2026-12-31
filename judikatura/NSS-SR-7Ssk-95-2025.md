@@ -26,3 +26,19 @@
 
 - § 12 — [01-chapter.md](../01-chapter.md)
 - § 2 — [01-chapter.md](../01-chapter.md)
+
+### [§ 2](../01-chapter.md#jud-sk-2-7ssk-95-2025)
+
+**Hranice súdneho prieskumu.** Podriadenosť zboru ministrovi podľa odseku 4 vysvetľuje, komu patrí hodnotenie práce riaditeľa krajského riaditeľstva. Pri preskúmaní jeho odvolania podľa § 50 ods. 2 súd rozlíšil posúdenie námietky diskriminácie od hodnotenia kvality riadenia. Žalobca neuviedol kvalifikovaný diskriminačný dôvod. Výhrady k spôsobu riadenia súd za taký dôvod nepovažoval.
+
+### [§ 50](../02-chapter.md#jud-sk-50-7ssk-95-2025)
+
+**Odvolanie nadriadeného.** Riaditeľ krajského riaditeľstva bol nadriadeným. Minister v personálnom rozkaze odkázal na odsek 2. Kasačný súd odlíšil túto právomoc od odvolania podľa odseku 1. Vysvetlil tiež, prečo na vec nepreniesol záver zo skoršej úpravy, ktorá odvolanie výslovne podmieňovala dôležitým záujmom služby. Kasačnú sťažnosť zamietol.
+
+> „Odvolanie „bez uvedenia dôvodu" nie je samostatným právnym dôvodom odvolania, a preto minister nemusí tieto slová výslovne citovať vo svojom rozhodnutí ako dôvod odvolania.“
+
+### [§ 150a](../05-chapter.md#jud-sk-150a-7ssk-95-2025)
+
+**Vyjadrenie k podkladom.** Pred vydaním rozkazu dostal žalobca na vyjadrenie 24 hodín a túto možnosť využil. Kasačný súd spojil rozsah vyjadrenia s otázkou, či žalobca patril medzi nadriadených podľa § 50 ods. 2. Osobitne skúmal, či v konaní o rozklade pribudli ďalšie podklady. Z okolností prípadu nemožno odvodiť všeobecnú lehotu na vyjadrenie.
+
+> „V konaní o rozklade minister neobstaral žiadne dodatočné podklady, takže sa žalobca ani nemal k čomu (dodatočne) vyjadrovať.“

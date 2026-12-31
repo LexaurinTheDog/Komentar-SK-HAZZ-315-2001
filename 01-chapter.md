@@ -37,6 +37,12 @@ Ustanovenie je konštitutívnym základom celého zákona — priamo zákonom sa
 - *NSS SR* [7Ssk/95/2025](https://obcan.justice.sk/content/public/item/e352630a-6798-4833-b622-2be169218e88) — 28. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-95-2025.md)
   > „Výhrady k spôsobu výkonu funkcie sú totiž práve tými výhradami, kvôli ktorým je v § 50 ods. 2 cit. zák. ustanovené oprávnenie ministra odvolať nadriadeného bez uvedenia dôvodu ustanovené. Správny súd pritom na základe cit. § 27 ods. 2 SSP nie je oprávnený posudzovať, či výhrady ministra sú oprávnené alebo nie, resp. či nadriadený vykonáva svoju funkciu dobre alebo nie; posúdiť to je totiž práve súčasťou oprávnení ministra ako hlavy zboru (porov. § 2 ods. 4 zákona č. 315/2001 Z. z.), ktorý je oprávnený z toho vyvodiť dôsledky na trvanie funkcie nadriadeného.“
 
+<a name="jud-sk-2-7ssk-95-2025"></a>
+
+**Hranice súdneho prieskumu.** Podriadenosť zboru ministrovi podľa odseku 4 vysvetľuje, komu patrí hodnotenie práce riaditeľa krajského riaditeľstva. Pri preskúmaní jeho odvolania podľa § 50 ods. 2 súd rozlíšil posúdenie námietky diskriminácie od hodnotenia kvality riadenia. Žalobca neuviedol kvalifikovaný diskriminačný dôvod. Výhrady k spôsobu riadenia súd za taký dôvod nepovažoval.
+
+*NSS SR, rozsudok [7Ssk/95/2025](https://obcan.justice.sk/content/public/item/e352630a-6798-4833-b622-2be169218e88) z 28. 1. 2026, ECLI:SK:NSSSR:2026:0724101225.1, bod 9.* · [Karta rozhodnutia](judikatura/NSS-SR-7Ssk-95-2025.md)
+
 ### § 3
 
 **Doslovné znenie:**

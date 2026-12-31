@@ -436,6 +436,14 @@ Ustanovenie upravuje mechanizmus ukončenia výkonu funkcie nadriadeného, prič
 - *NSS SR* [6Ssk/150/2025](https://obcan.justice.sk/content/public/item/c00d8e6b-1d91-41d3-b943-b66c669baf4b) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-150-2025.md)
   > „Možno sa stotožniť so správnym súdom, že samotné posúdenie vylúčenia odkladného účinku z dôvodu naliehavosti všeobecného záujmu je ponechané na správnej úvahe správneho orgánu, avšak na rozdiel od dôvodu odvolania nadriadeného z funkcie podľa § 50 ods. 2 zákona č. 315/2001 Z.z. v tomto prípade je … nevyhnutné, aby bola naliehavosť všeobecného záujmu nielen deklarovaná, ale aby bola aj naplnená konkrétnym obsahom.“
 
+<a name="jud-sk-50-7ssk-95-2025"></a>
+
+**Odvolanie nadriadeného.** Riaditeľ krajského riaditeľstva bol nadriadeným. Minister v personálnom rozkaze odkázal na odsek 2. Kasačný súd odlíšil túto právomoc od odvolania podľa odseku 1. Vysvetlil tiež, prečo na vec nepreniesol záver zo skoršej úpravy, ktorá odvolanie výslovne podmieňovala dôležitým záujmom služby. Kasačnú sťažnosť zamietol.
+
+> „Odvolanie „bez uvedenia dôvodu" nie je samostatným právnym dôvodom odvolania, a preto minister nemusí tieto slová výslovne citovať vo svojom rozhodnutí ako dôvod odvolania.“
+
+*NSS SR, rozsudok [7Ssk/95/2025](https://obcan.justice.sk/content/public/item/e352630a-6798-4833-b622-2be169218e88) z 28. 1. 2026, ECLI:SK:NSSSR:2026:0724101225.1, body 7 až 11.* · [Karta rozhodnutia](judikatura/NSS-SR-7Ssk-95-2025.md)
+
 ### § 51
 
 **Doslovné znenie:**

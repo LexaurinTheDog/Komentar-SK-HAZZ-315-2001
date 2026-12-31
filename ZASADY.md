@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [315/2001 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2001/315/)
 
-Vyťažených bolo 22 judikatúrnych téz z 13 miestnych rozhodnutí.
+Vyťažených bolo 25 judikatúrnych téz z 13 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -16,6 +16,10 @@ Vyťažených bolo 22 judikatúrnych téz z 13 miestnych rozhodnutí.
 
 - *NSS SR* [7Ssk/95/2025](judikatura/NSS-SR-7Ssk-95-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/e352630a-6798-4833-b622-2be169218e88)) — 28. 1. 2026, rozsudok, citovaná pasáž
   > „Výhrady k spôsobu výkonu funkcie sú totiž práve tými výhradami, kvôli ktorým je v § 50 ods. 2 cit. zák. ustanovené oprávnenie ministra odvolať nadriadeného bez uvedenia dôvodu ustanovené. Správny súd pritom na základe cit. § 27 ods. 2 SSP nie je oprávnený posudzovať, či výhrady ministra sú oprávnené alebo nie, resp. či nadriadený vykonáva svoju funkciu dobre alebo nie; posúdiť to je totiž práve súčasťou oprávnení ministra ako hlavy zboru (porov. § 2 ods. 4 zákona č. 315/2001 Z. z.), ktorý je oprávnený z toho vyvodiť dôsledky na trvanie funkcie nadriadeného.“
+
+**Hranice súdneho prieskumu.** Podriadenosť zboru ministrovi podľa odseku 4 vysvetľuje, komu patrí hodnotenie práce riaditeľa krajského riaditeľstva. Pri preskúmaní jeho odvolania podľa § 50 ods. 2 súd rozlíšil posúdenie námietky diskriminácie od hodnotenia kvality riadenia. Žalobca neuviedol kvalifikovaný diskriminačný dôvod. Výhrady k spôsobu riadenia súd za taký dôvod nepovažoval.
+
+[NSS SR, 7Ssk/95/2025](judikatura/NSS-SR-7Ssk-95-2025.md) · [§ 2](01-chapter.md#jud-sk-2-7ssk-95-2025)
 
 ### [§ 41](02-chapter.md)
 
@@ -31,6 +35,12 @@ Vyťažených bolo 22 judikatúrnych téz z 13 miestnych rozhodnutí.
 - *NSS SR* [6Ssk/150/2025](judikatura/NSS-SR-6Ssk-150-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/c00d8e6b-1d91-41d3-b943-b66c669baf4b)) — 25. 3. 2026, rozsudok, citovaná pasáž
   > „Možno sa stotožniť so správnym súdom, že samotné posúdenie vylúčenia odkladného účinku z dôvodu naliehavosti všeobecného záujmu je ponechané na správnej úvahe správneho orgánu, avšak na rozdiel od dôvodu odvolania nadriadeného z funkcie podľa § 50 ods. 2 zákona č. 315/2001 Z.z. v tomto prípade je … nevyhnutné, aby bola naliehavosť všeobecného záujmu nielen deklarovaná, ale aby bola aj naplnená konkrétnym obsahom.“
 
+**Odvolanie nadriadeného.** Riaditeľ krajského riaditeľstva bol nadriadeným. Minister v personálnom rozkaze odkázal na odsek 2. Kasačný súd odlíšil túto právomoc od odvolania podľa odseku 1. Vysvetlil tiež, prečo na vec nepreniesol záver zo skoršej úpravy, ktorá odvolanie výslovne podmieňovala dôležitým záujmom služby. Kasačnú sťažnosť zamietol.
+
+> „Odvolanie „bez uvedenia dôvodu" nie je samostatným právnym dôvodom odvolania, a preto minister nemusí tieto slová výslovne citovať vo svojom rozhodnutí ako dôvod odvolania.“
+
+[NSS SR, 7Ssk/95/2025](judikatura/NSS-SR-7Ssk-95-2025.md) · [§ 50](02-chapter.md#jud-sk-50-7ssk-95-2025)
+
 ### [§ 134ae](04-chapter.md)
 
 - *NS SR* [2Sžo/43/2016](judikatura/NS-SR-2Sžo-43-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/b67dd45c-d699-47de-bed7-dc4496a25d15)) — 23. 5. 2018, rozsudok, citovaná pasáž
@@ -42,6 +52,12 @@ Vyťažených bolo 22 judikatúrnych téz z 13 miestnych rozhodnutí.
 
 - *NS SR* [3Sžk/26/2017](judikatura/NS-SR-3Sžk-26-2017.md) ([plný text](https://www.nsud.sk/data/att/f61/537786.6e6123.pdf)) — 27. 9. 2018, rozsudok, citovaná pasáž
   > „Súd sa stotožňuje s názorom krajského súdu, podľa ktorého sa v administratívnom spise nenachádza vyjadrenie žalobkyne k podkladom rozhodnutia, s týmito nebola preukázateľným spôsobom oboznámená, pričom na vyjadrenie k podkladom nebola žalobkyňa ani vyzvaná, čím došlo k porušeniu ustanovenia § 150a ods. 1 zákona o HaZZ. Ak prvostupňový orgán verejnej správy - služobný úrad, účastníkovi konania neumožnil vyjadriť sa k podkladom pre rozhodnutie a k spôsobu ich zistenia, prípadne ak by mu nedal možnosť na podanie návrhov na doplnenie dokazovania, porušil by procesné práva účastníka konania a dopustil sa vady, ktorá má vplyv na zákonnosť rozhodnutia.“
+
+**Vyjadrenie k podkladom.** Pred vydaním rozkazu dostal žalobca na vyjadrenie 24 hodín a túto možnosť využil. Kasačný súd spojil rozsah vyjadrenia s otázkou, či žalobca patril medzi nadriadených podľa § 50 ods. 2. Osobitne skúmal, či v konaní o rozklade pribudli ďalšie podklady. Z okolností prípadu nemožno odvodiť všeobecnú lehotu na vyjadrenie.
+
+> „V konaní o rozklade minister neobstaral žiadne dodatočné podklady, takže sa žalobca ani nemal k čomu (dodatočne) vyjadrovať.“
+
+[NSS SR, 7Ssk/95/2025](judikatura/NSS-SR-7Ssk-95-2025.md) · [§ 150a](05-chapter.md#jud-sk-150a-7ssk-95-2025)
 
 ### [§ 155](05-chapter.md)
 
