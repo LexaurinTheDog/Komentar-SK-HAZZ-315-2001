@@ -158,6 +158,14 @@ Ustanovenie predstavuje jadro procesných záruk vzťahujúcich sa na vydávanie
 - *NS SR* [3Sžk/26/2017](https://www.nsud.sk/data/att/f61/537786.6e6123.pdf) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-26-2017.md)
   > „Súd sa stotožňuje s názorom krajského súdu, podľa ktorého sa v administratívnom spise nenachádza vyjadrenie žalobkyne k podkladom rozhodnutia, s týmito nebola preukázateľným spôsobom oboznámená, pričom na vyjadrenie k podkladom nebola žalobkyňa ani vyzvaná, čím došlo k porušeniu ustanovenia § 150a ods. 1 zákona o HaZZ. Ak prvostupňový orgán verejnej správy - služobný úrad, účastníkovi konania neumožnil vyjadriť sa k podkladom pre rozhodnutie a k spôsobu ich zistenia, prípadne ak by mu nedal možnosť na podanie návrhov na doplnenie dokazovania, porušil by procesné práva účastníka konania a dopustil sa vady, ktorá má vplyv na zákonnosť rozhodnutia.“
 
+<a name="jud-sk-150a-7ssk-95-2025"></a>
+
+**Vyjadrenie k podkladom.** Pred vydaním rozkazu dostal žalobca na vyjadrenie 24 hodín a túto možnosť využil. Kasačný súd spojil rozsah vyjadrenia s otázkou, či žalobca patril medzi nadriadených podľa § 50 ods. 2. Osobitne skúmal, či v konaní o rozklade pribudli ďalšie podklady. Z okolností prípadu nemožno odvodiť všeobecnú lehotu na vyjadrenie.
+
+> „V konaní o rozklade minister neobstaral žiadne dodatočné podklady, takže sa žalobca ani nemal k čomu (dodatočne) vyjadrovať.“
+
+*NSS SR, rozsudok [7Ssk/95/2025](https://obcan.justice.sk/content/public/item/e352630a-6798-4833-b622-2be169218e88) z 28. 1. 2026, ECLI:SK:NSSSR:2026:0724101225.1, body 1 a 10.* · [Karta rozhodnutia](judikatura/NSS-SR-7Ssk-95-2025.md)
+
 ### § 151
 
 **Doslovné znenie:**
